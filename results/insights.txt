@@ -1,0 +1,64 @@
+Food Delivery Business Intelligence – Key Insights
+
+Project Overview
+
+Analysed a food delivery dataset using MySQL to understand business performance, customer behaviour, restaurant performance, and delivery efficiency.
+
+Dataset Summary
+
+- Customers: 100
+- Restaurants: 20
+- Orders: 1,000
+- Order Items: 2,595
+- Deliveries: 1,000
+- Payments: 1,000
+
+Key Business Insights
+
+1. Order Performance
+
+- Delivered orders: 891
+- Cancelled orders: 66
+- Preparing orders: 43
+- Cancellation rate: 6.6%
+- Delivery success rate: 89.1%
+
+2. Revenue Performance
+
+- Delivered revenue: ₹10,48,830
+- Average order value: ₹1,177.14
+- Highest revenue month: September
+- Lowest revenue month: December
+
+3. Restaurant Performance
+
+Top 5 restaurants by revenue:
+
+1. Idli Express – ₹71,050
+2. Curry Leaf – ₹63,460
+3. Pizza Square – ₹63,240
+4. Biryani House – ₹59,420
+5. Spice Route – ₹58,540
+
+4. Customer Performance
+
+Top customer by revenue: Divya Kumar – ₹22,310.
+
+5. Delivery Performance
+
+Average delivery time: 36.49 minutes.
+
+Tools and Skills
+
+- MySQL
+- SQL Joins
+- Aggregate Functions
+- Subqueries
+- CTEs and Recursive CTEs
+- Window Functions
+- Data Cleaning and Validation
+- Business Intelligence and Data Analysis
+
+Conclusion
+
+This project demonstrates how SQL can be used to clean data, analyse business performance, identify trends, and generate actionable business insights.

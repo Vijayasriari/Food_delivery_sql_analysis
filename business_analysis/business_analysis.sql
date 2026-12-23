@@ -1,0 +1,17 @@
+select count(*)  as total_customer from orders;
+select sum(quantity * unit_price)as revenue from order_items;
+select o.order_status,sum(oi.quantity*oi.unit_price) as revenue from orders o join order_items oi on o.order_id=oi.order_id group by o.order_status;
+select o.order_status,sum(oi.quantity*oi.unit_price)as revenue from orders o join order_items oi on o.order_id=oi.order_id where o.order_status='delivered';
+select order_status, count(*) as total_order from orders group by order_status;
+select round(count(case when order_status='cancelled' then 1 end)*100.0/count(*),1) as cancellation_rate from orders;
+select round(count(case when order_status='delivered' then 1 end)*100.0/count(*),2)as success_rate from orders;
+select round(sum(oi.quantity*oi.unit_price)/count(distinct o.order_id),2)as aov from orders o join order_items oi on o.order_id=oi.order_id where o.order_status='delivered';
+select monthname(o.order_date)as month_name,month(o.order_date)as month_number,sum(oi.quantity*oi.unit_price)as revenue from orders o join order_items oi on o.order_id=oi.order_id where o.order_status='delivered' group by monthname(o.order_date),month(o.order_date)order by month_number;
+select r.restaurant_name,sum(oi.quantity*oi.unit_price)as revenue from restaurants r join orders o on r.restaurant_id=o.restaurant_id join order_items oi on o.order_id=oi.order_id where o.order_status='delivered' group by r.restaurant_id,r.restaurant_name order by revenue desc limit 5;
+select c.customer_name,sum(oi.quantity*oi.unit_price)as spent from customers c join orders o on c.customer_id=o.customer_id join order_items oi on o.order_id=oi.order_id where order_status='delivered' group by c.customer_name,c.customer_id order by spent desc limit 5;
+select p.payment_method,count(*) as total_payments,sum(p.payment_amount)as total_amount from payments p join orders o on p.order_id=o.order_id where o.order_status='delivered' and p.payment_status='paid' group by p.payment_method order by total_payments desc;
+select round(avg(timestampdiff(minute,pickup_time,delivered_time)),2)from deliveries where delivery_status='delivered'and pickup_time is not null and delivered_time is not null;
+select r.city,round(avg(timestampdiff(minute,d.pickup_time,d.delivered_time)),2)as avg_time from deliveries d join orders o on d.order_id=o.order_id join restaurants r on o.restaurant_id=r.restaurant_id where d.delivery_status='delivered'and d.pickup_time is not null and d.delivered_time is not null group by r.city order by avg_time;
+select r.restaurant_name,count(o.order_id)as cancelled_orders from restaurants r join orders o on r.restaurant_id=o.restaurant_id where o.order_status='cancelled' group by r.restaurant_id,r.restaurant_name order by cancelled_orders desc;
+select delivery_status,count(*) as total_deliveries from deliveries group by delivery_status order by total_deliveries desc;
+select payment_status,count(*)as total_payments,sum(payment_amount)as amount from payments group by payment_status order by total_payments desc;

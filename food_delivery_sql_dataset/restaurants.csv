@@ -1,0 +1,21 @@
+restaurant_id,restaurant_name,city,cuisine,rating
+1,Anjappar,Bengaluru,Chinese,3.9
+2,Saravana Bhavan,Hyderabad,Biryani,3.7
+3,The Burger Hub,Chennai,Multi-cuisine,4.7
+4,Spice Route,Madurai,Chinese,4.3
+5,Dosa Corner,Hyderabad,Fast Food,4.4
+6,Pizza Square,Madurai,North Indian,3.5
+7,Madras Meals,Coimbatore,Multi-cuisine,4.5
+8,Biryani House,Bengaluru,Biryani,4.2
+9,Green Bowl,Coimbatore,Biryani,4.6
+10,Tandoori Tales,Hyderabad,Chinese,3.6
+11,Wok Express,Madurai,Biryani,4.3
+12,Curry Leaf,Coimbatore,Fast Food,4.0
+13,Cafe Aroma,Bengaluru,Biryani,4.0
+14,Grill Nation,Bengaluru,Multi-cuisine,3.3
+15,Idli Express,Madurai,Multi-cuisine,4.3
+16,Namma Kitchen,Hyderabad,South Indian,4.6
+17,Wrap & Roll,Bengaluru,Multi-cuisine,3.7
+18,Royal Thali,Bengaluru,North Indian,3.2
+19,Pasta Point,Bengaluru,Fast Food,4.2
+20,Chaat Street,Chennai,Fast Food,3.9
